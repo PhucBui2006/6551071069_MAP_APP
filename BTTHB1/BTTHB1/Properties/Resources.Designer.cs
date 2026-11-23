@@ -78,5 +78,10 @@ namespace HotelManagement.Properties
         public static Image delete => GetImage("delete");
         public static Image Giuong => GetImage("Giuong");
         public static Image details => GetImage("details");
+        public static Image DichVu => GetImage("DichVu");
+        public static Image TienNghi => GetImage("TienNghi");
+        public static Image KhachHang => GetImage("KhachHang");
+        public static Image NhanVien => GetImage("NhanVien");
+        public static Image Add => GetImage("Add");
     }
 }
