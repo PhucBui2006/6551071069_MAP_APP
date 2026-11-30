@@ -41,7 +41,7 @@ namespace HotelManagement
 
         private void button13_Click(object sender, EventArgs e)
         {
-            HienThiDangPhatTrien("Thống kê");
+            LoadFormCon(new ThongKe.FormThongKe());
         }
 
         private void btnTrangChu_Click(object sender, EventArgs e)
@@ -51,7 +51,7 @@ namespace HotelManagement
 
         private void button5_Click(object sender, EventArgs e)
         {
-            HienThiDangPhatTrien("Danh sách tài khoản");
+            LoadFormCon(new TaiKhoan.FormDanhSachTaiKhoan());
         }
 
         private void button4_Click(object sender, EventArgs e)
@@ -91,12 +91,12 @@ namespace HotelManagement
 
         private void button9_Click(object sender, EventArgs e)
         {
-            HienThiDangPhatTrien("Danh sách đặt phòng");
+            LoadFormCon(new PhieuThue.FormDanhSachPhieuThue());
         }
 
         private void button10_Click(object sender, EventArgs e)
         {
-            HienThiDangPhatTrien("Danh sách hóa đơn");
+            LoadFormCon(new HoaDon.FormDanhSachHoaDon());
         }
 
         private void FormMain_Load(object sender, EventArgs e)

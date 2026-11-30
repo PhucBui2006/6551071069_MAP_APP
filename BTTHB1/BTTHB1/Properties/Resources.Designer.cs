@@ -82,6 +82,25 @@ namespace HotelManagement.Properties
         public static Image TienNghi => GetImage("TienNghi");
         public static Image KhachHang => GetImage("KhachHang");
         public static Image NhanVien => GetImage("NhanVien");
+        public static Image NhanVien1 => GetImage("NhanVien1");
         public static Image Add => GetImage("Add");
+        public static Image PhieuThue => GetImage("PhieuThue");
+        public static Image DichVu1 => GetImage("DichVu1");
+        public static Image money => GetImage("money");
+        public static Image CalendarPick => GetImage("CalendarPick");
+        public static Image Name => GetImage("Name");
+        public static Image heart => GetImage("heart");
+        public static Image printer => GetImage("printer");
+        public static Image pictureIconNoneBackGroundResize55 => GetImage("pictureIconNoneBackGroundResize55");
+        public static Image TaiKhoan => GetImage("TaiKhoan");
+        public static Image DoanhThuThue => GetImage("DoanhThuThue");
+        public static Image DoanhThu => GetImage("DoanhThu");
+        public static Image SoPhongDat => GetImage("SoPhongDat");
+        public static Image ThuePhongChart => GetImage("ThuePhongChart");
+        public static Image DichVuChart => GetImage("DichVuChart");
+        public static Image DatPhongChart => GetImage("DatPhongChart");
+        public static Image top1 => GetImage("top1");
+        public static Image top2 => GetImage("top2");
+        public static Image top3 => GetImage("top3");
     }
 }
